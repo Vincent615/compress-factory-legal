@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<!--
+  來源:convert-factory-legal/privacy-en.html(章節基準)+ privacy-factory-legal/privacy-en.html
+  (App 特有章節示例)。示例填值 = Compress Factory。與 privacy.html 逐章對應,插入特有章節時兩檔要同步。
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="index,follow" />
+<!-- ★ 改這裡:App 名 -->
+<title>Privacy Policy — Compress Factory</title>
+<style>
+  /* 品牌 token 集中此處。--accent = 每個 App 唯一要換的顏色(= 行銷站 --royal):
+       掃描 #0B8857 / 壓縮 #1E56B4 / 轉換 #6D28D9 / 隱私 #B8860B
+     ★ 改這裡(注意:5 個 html 檔都要一起換!privacy-factory-legal 曾整包沿用紫 #6D28D9
+       忘了換成金 #B8860B——這是本模板要防的已知 bug 模式)
+     中性色 --ink/--muted/--line/--bg 為染紫調的近白,兩個既有 repo 均沿用同值,可不動。 */
+  :root { --ink:#231a35; --muted:#5d5470; --line:#e6e0f2; --bg:#faf8fe; --accent:#1E56B4; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,"PingFang TC","Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;
+    line-height:1.8; -webkit-text-size-adjust:100%; }
+  .wrap { max-width:760px; margin:0 auto; padding:56px 22px 96px; }
+  header { border-bottom:2px solid var(--accent); padding-bottom:18px; margin-bottom:14px; }
+  h1 { font-size:1.7rem; margin:0 0 6px; letter-spacing:-.01em; }
+  .sub { color:var(--muted); font-size:.92rem; }
+  h2 { font-size:1.18rem; margin:38px 0 10px; padding-left:11px; border-left:4px solid var(--accent); }
+  p, li { font-size:1rem; color:#2e2540; }
+  ul { padding-left:1.2em; }
+  li { margin:5px 0; }
+  a { color:var(--accent); }
+  .note { background:#fff; border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:18px 0; font-size:.95rem; color:var(--muted); }
+  .lang { float:right; font-size:.9rem; }
+  footer { margin-top:54px; padding-top:18px; border-top:1px solid var(--line); color:var(--muted); font-size:.88rem; }
+  strong { color:var(--ink); }
+  .cards { display:grid; gap:14px; margin-top:26px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:14px; padding:18px 20px; text-decoration:none; }
+  .card b { color:var(--ink); font-size:1.05rem; }
+  .card span { display:block; color:var(--muted); font-size:.92rem; margin-top:4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <a class="lang" href="privacy.html">繁體中文</a>
+    <h1>Privacy Policy</h1>
+    <!-- ★ 改這裡:App 名 + 生效日 -->
+    <div class="sub">Compress Factory · Last updated &amp; effective: July 25, 2026</div>
+  </header>
+
+  <!-- ★ 改這裡:App 名 -->
+  <p>This Privacy Policy explains how the "Compress Factory" mobile application (the "App") handles your data.
+  The App is developed and provided by <strong>Pin-Han Su</strong> ("we", "us").</p>
+
+  <!-- ★ 改這裡:處理對象一句話(其餘承諾句逐字保留) -->
+  <div class="note">In short: every photo and PDF compression happens <strong>entirely on your device</strong>.
+  We operate no servers; your files <strong>never leave your device</strong>, and we <strong>collect no personal data whatsoever</strong>.
+  The App contains no ads and no third-party tracking or analytics.</div>
+
+  <h2>1. We collect nothing</h2>
+  <!-- ★ 改這裡:處理對象措辭 -->
+  <p>The App has no accounts, no backend servers, and no analytics SDKs. Photos and PDFs you select are
+  processed on-device only, and you decide where compressed files go (Photos, the Files app, or the share sheet).
+  We cannot access — and never receive — any of your files or usage data.</p>
+
+  <h2>2. Settings stored on your device</h2>
+  <p>The following live only in your device's local preferences (UserDefaults), are never uploaded,
+  and are removed when you delete the App:</p>
+  <!-- ★ 改這裡:本機儲存項目清單(與 privacy.html 第二章同步) -->
+  <ul>
+    <li>Your preferences, such as the default target size</li>
+    <li>Compression history (file name, sizes and a thumbnail, kept on-device only; enable 30-day auto-cleanup or clear it all anytime in Settings)</li>
+    <li>A local cache of your Pro unlock status</li>
+  </ul>
+
+  <h2>3. Photo and media access</h2>
+  <p>Photo selection uses Apple's system photo picker (PhotosPicker); the App <strong>only receives the items you
+  actively select</strong> and cannot browse your library. Saving results back to Photos requests the system's
+  "Add to Photos" permission — the App writes only and never reads.
+  By default, compression also strips metadata such as GPS location and capture date from photos, so you can share and upload with confidence.</p>
+
+  <h2>4. Share Extension</h2>
+  <p>You can send photos to the App from other apps via the share sheet. The extension only receives the items you
+  share at that moment and processes them exactly like the main app — <strong>entirely on-device</strong>,
+  with nothing uploaded.</p>
+
+  <h2>5. In-app purchase</h2>
+  <!-- ★ 改這裡:Pro 名稱 -->
+  <p>"Compress Factory Pro" is a <strong>one-time purchase</strong> (not a subscription), handled entirely by the
+  <strong>Apple App Store</strong>. We never see your name, Apple Account or payment details. Receipt validation and
+  restore are performed on-device via Apple's StoreKit.</p>
+
+  <!-- ▼ App 特有章節插入點 2。示例:privacy-factory-legal/privacy-en.html
+       "6. An honest note about output files"(輸出檔重新產生時系統可能寫入 generator marker 與
+       processing time 等技術性資訊、不含個人資料)──涉及輸出檔再生成的 App 建議加。 ▲ -->
+
+  <h2>6. Children's privacy</h2>
+  <p>The App is not directed at children, and since it collects no data, no children's personal data is ever collected.</p>
+
+  <h2>7. Changes to this policy</h2>
+  <p>If future features change how data is handled, we will update this page and its "last updated" date,
+  and note material changes prominently inside the App.</p>
+
+  <h2>8. Contact</h2>
+  <p>Questions about this policy: <a href="mailto:finexam.support@gmail.com">finexam.support@gmail.com</a></p>
+
+  <!-- ★ 改這裡:App 名 -->
+  <footer>© 2026 蘇品翰 · Pin-Han Su · Compress Factory</footer>
+
+</div>
+</body>
+</html>
